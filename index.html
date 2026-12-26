@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <title>кто зашел и прочитал тот лох</title>
-<meta name="description" content="">
+<meta property="og:title" content="кто зашел и прочитал тот лох">
+<meta property="og:description" content=" ">
+<meta name="description" content=" ">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
@@ -73,6 +75,10 @@
     opacity: 0.9;
   }
 
+  .text .sub::before {
+    content: "(какой подарок на др?)";
+  }
+
   @keyframes fadeIn {
     from { opacity: 0; }
     to   { opacity: 1; }
@@ -84,7 +90,7 @@
   <div class="vignette"></div>
   <div class="text">
     <div class="main">кто зашел и прочитал тот лох</div>
-    <div class="sub">(какой подарок на др?)</div>
+    <div class="sub"></div>
   </div>
 </body>
 </html>
