@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Текст</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #000;
+    overflow: hidden;
+  }
+
+  .bg {
+    position: fixed;
+    inset: 0;
+    background: url('clown.jpg') center/cover no-repeat;
+    filter: brightness(0.5) contrast(1.05);
+    z-index: 0;
+    animation: slowZoom 30s ease-in-out infinite alternate;
+  }
+
+  @keyframes slowZoom {
+    from { transform: scale(1); }
+    to   { transform: scale(1.08); }
+  }
+
+  .vignette {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background: radial-gradient(ellipse at center,
+                rgba(0,0,0,0) 40%,
+                rgba(0,0,0,0.75) 100%);
+  }
+
+  .text {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 6vw;
+    font-family: "Cormorant Garamond", "Times New Roman", serif;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(255,255,255,0.55),
+                 0 4px 24px rgba(0,0,0,0.85);
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+  }
+
+  .text .main {
+    font-size: 7vw;
+    letter-spacing: 0.04em;
+  }
+
+  .text .sub {
+    font-size: 3.2vw;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    margin-top: 2.5vw;
+    opacity: 0.9;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="vignette"></div>
+  <div class="text">
+    <div class="main">кто зашел и прочитал тот лох</div>
+    <div class="sub">(какой подарок на др?)</div>
+  </div>
+</body>
+</html>
